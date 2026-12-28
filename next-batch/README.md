@@ -1,3 +1,14 @@
-# Tailored AI demos, Munich and Frankfurt next batch
+# Applied AI Projects
 
-Ten small synthetic demos, one per ranked company in workspace/proactivity/munich-frankfurt-next-batch-2026-12-28.md. Each folder has demo.py, test_demo.py and README.md. Run all tests with: python3 run_all_tests.py
+Additional projects in enterprise operations, RAG evaluation, document extraction and workflow automation.
+
+- [Enterprise Operations Agent](enterprise-operations-agent/)
+- [Workflow Orchestration Queue](workflow-orchestration-queue/)
+- [Agent Safety Guardrails](agent-safety-guardrails/)
+- [RAG Evaluation Lab](rag-evaluation-lab/)
+- [Knowledge Card Studio](knowledge-card-studio/)
+- [Document Extraction Validator](document-extraction-validator/)
+- [Meeting Action Extractor](meeting-action-extractor/)
+- [Investment Sourcing Assistant](investment-sourcing-assistant/)
+- [Energy Market Brief](energy-market-brief/)
+- [Issue Triage Assistant](issue-triage-assistant/)

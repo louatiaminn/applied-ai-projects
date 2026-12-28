@@ -1,14 +1,27 @@
-# Tailored AI Demos
+# Applied AI Projects
 
-Small working Python demos built for specific company applications. Each project is deterministic, tested and honest about scope. No external services and no invented metrics.
+Small working Python projects exploring document intelligence, healthcare operations, finance automation, manufacturing workflows and agent safety. Each project is deterministic, tested and honest about scope. No external services and no invented metrics.
 
-- [ESG Disclosure Parser](bavest-esg-parser/) for Bavest
-- [Consultation Note to Billing Codes](meda-consultation-billing/) for meda
-- [Index Simulator](solactive-index-simulator/) for Solactive
-- [Invoice Reconciliation Engine](donnerstag-invoice-reconciliation/) for Donnerstag.ai
-- [Workflow Audit Trail](pripares-workflow-audit/) for pripares
-- [Pharmacy Paperwork Agent](sanvivo-pharmacy-paperwork/) for Sanvivo
-- [RFQ Quote Assistant](spanflug-rfq-quote/) for Spanflug
-- [Clinical RAG Guardrails](avelios-clinical-rag-guardrails/) for Avelios Medical
-- [Supplier Matching Engine](sanovio-supplier-matching/) for SANOVIO
-- [Phishing Simulation Detector](revel8-phishing-detector/) for revel8
+- [ESG Document Intelligence](esg-document-intelligence/)
+- [Clinical Documentation Assistant](clinical-documentation-assistant/)
+- [Market Index Lab](market-index-lab/)
+- [Finance Reconciliation Engine](finance-reconciliation-engine/)
+- [Process Audit Agent](process-audit-agent/)
+- [Pharmacy Operations Assistant](pharmacy-operations-assistant/)
+- [Manufacturing Quote Assistant](manufacturing-quote-assistant/)
+- [Clinical Knowledge Guardrails](clinical-knowledge-guardrails/)
+- [Supplier Matching Engine](supplier-matching-engine/)
+- [Security Awareness Simulator](security-awareness-simulator/)
+
+## More projects
+
+- [Enterprise Operations Agent](next-batch/enterprise-operations-agent/)
+- [Workflow Orchestration Queue](next-batch/workflow-orchestration-queue/)
+- [Agent Safety Guardrails](next-batch/agent-safety-guardrails/)
+- [RAG Evaluation Lab](next-batch/rag-evaluation-lab/)
+- [Knowledge Card Studio](next-batch/knowledge-card-studio/)
+- [Document Extraction Validator](next-batch/document-extraction-validator/)
+- [Meeting Action Extractor](next-batch/meeting-action-extractor/)
+- [Investment Sourcing Assistant](next-batch/investment-sourcing-assistant/)
+- [Energy Market Brief](next-batch/energy-market-brief/)
+- [Issue Triage Assistant](next-batch/issue-triage-assistant/)

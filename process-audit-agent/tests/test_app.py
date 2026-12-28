@@ -1,0 +1,11 @@
+from app import analyse
+
+def test_sample_scores():
+ r=analyse('Workflow step owner approval audit trail complete.')
+ assert r.score > 0.5
+ assert r.evidence
+
+def test_empty_flags():
+ r=analyse('')
+ assert 'empty_input' in r.flags
+ assert r.score == 0

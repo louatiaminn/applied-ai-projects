@@ -25,3 +25,8 @@ Small working Python projects exploring document intelligence, healthcare operat
 - [Investment Sourcing Assistant](next-batch/investment-sourcing-assistant/)
 - [Energy Market Brief](next-batch/energy-market-brief/)
 - [Issue Triage Assistant](next-batch/issue-triage-assistant/)
+- [Agent Reliability Lab](next-batch/agent-reliability-lab/)
+- [Audio Production Workflow](next-batch/audio-production-workflow/)
+- [Cloud Deployment Console](next-batch/cloud-deployment-console/)
+- [Tutoring Session Assistant](next-batch/tutoring-session-assistant/)
+- [Process Automation Studio](next-batch/process-automation-studio/)
